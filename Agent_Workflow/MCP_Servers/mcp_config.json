@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "youtube-workspace-files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "E:/YT"]
+    },
+    "youtube-transcript": {
+      "command": "node",
+      "args": ["E:/YT/04_GitHub_and_Skills/MCP_Servers/mcp-server-youtube-transcript/dist/index.js"]
+    },
+    "youtube-automation": {
+      "command": "python",
+      "args": ["-m", "youtube_mcp_server"],
+      "cwd": "E:/YT/04_GitHub_and_Skills/MCP_Servers/youtube-mcp-server",
+      "env": {
+        "YOUTUBE_API_KEY": "YOUR_YOUTUBE_API_KEY_HERE"
+      }
+    }
+  }
+}
