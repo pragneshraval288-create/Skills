@@ -1,0 +1,6 @@
+node_modules/
+*.mp4
+*.onnx
+pretrained_weights/
+ffmpeg/
+*.wav
